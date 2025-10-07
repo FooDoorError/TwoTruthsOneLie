@@ -14,9 +14,9 @@ I can speak fluent Klingon.
 
 <!-- ⬇️ COPY THE TEMPLATE BELOW THIS LINE ⬇️ -->
 
-[Your Full Name]
-Statement 1
+Lawk Mawaty
+I can speak Turkish
 
-Statement 2
+I have an older and younger brother
 
-Statement 3
+I am 19 years old
